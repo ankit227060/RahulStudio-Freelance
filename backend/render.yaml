@@ -1,0 +1,25 @@
+# Render Configuration for RahulStudio Backend
+version: 1
+
+services:
+  - name: rahulstudio-backend
+    type: web
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: EMAIL_USER
+        sync: false
+      - key: EMAIL_PASS
+        sync: false
+      - key: EMAIL_TO
+        value: rahulstudio230@gmail.com
+      - key: FRONTEND_URL
+        sync: false

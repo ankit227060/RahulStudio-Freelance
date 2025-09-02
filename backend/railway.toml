@@ -1,0 +1,11 @@
+# Railway Configuration for RahulStudio Backend
+# This file tells Railway how to deploy your backend
+
+[build]
+cmd = "npm install"
+
+[deploy]
+cmd = "npm start"
+
+[env]
+PORT = "5000"
