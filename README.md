@@ -71,30 +71,6 @@ PORT=5000
 REACT_APP_API_URL=http://localhost:5000
 ```
 
-## Contact Information
-
-- **Mobile**: 9560259282, 8383977150
-- **Email**: rahulstudio230@gmail.com
-- **Instagram**: https://www.instagram.com/rahulstudio09/
-- **Address**: Rz 8 A Uggarsain park, Dichaon Road, Delhi 110043
-
-## Deployment
-
-### Frontend (Vercel)
-1. Push your frontend code to GitHub
-2. Connect your GitHub repository to Vercel
-3. Set build settings: Build Command: `npm run build`, Output Directory: `build`
-4. Add environment variable: `REACT_APP_API_URL=https://your-backend-url.onrender.com`
-5. Deploy with automatic deployments on git push
-
-### Backend (Render)
-1. Push your backend code to GitHub
-2. Create new Web Service on Render
-3. Connect your GitHub repository
-4. Set build command: `npm install` and start command: `npm start`
-5. Add all environment variables (MongoDB, email settings, etc.)
-6. Deploy with automatic deployments on git push
-
 ## License
 
 © 2025 RahulStudio. All Rights Reserved.
