@@ -62,7 +62,7 @@ Create `.env` files in both frontend and backend directories:
 MONGODB_URI=your_mongodb_connection_string
 EMAIL_USER=your_email@gmail.com
 EMAIL_PASS=your_app_password
-EMAIL_TO=rahulstudio230@gmail.com
+EMAIL_TO=your_mail
 PORT=5000
 ```
 
